@@ -8,21 +8,21 @@ Constituer un ensemble de carte afin de créer un ensemble de nouvelles percepti
 
 **Premières recherches**
 
-Librairie Particles for P5 + [overpass-turbo] api. issus de openstreet map + export vers json...
-
-`doc API http://wiki.openstreetmap.org/wiki/Overpass_API`
+Librairie Particles for P5 + [overpass-turbo](http://overpass-turbo.eu) api. issus de openstreet map + export vers json...
+[Doc Api](http://wiki.openstreetmap.org/wiki/Overpass_API)
 
 **1re reflexions**
 
-> cartophoto des bancs > request by lat ; long pour affichage photo
-> Bench go !
-> flicker ( radial autour d'une geo )   https://www.flickr.com/services/api/explore/flickr.photos.search
-      https://github.com/processing/p5.js/wiki/Loading-external-files:-AJAX,-XML,-JSON
+> cartophoto des bancs > recherche par (latitude ; longitude) pour affichage photo
+> Une sorte de Bench go !
+> flicker ( radial autour d'une geo )  [Api Flickr] https://www.flickr.com/services/api/explore/flickr.photos.search
+   [docs supplémentaire]   https://github.com/processing/p5.js/wiki/Loading-external-files:-AJAX,-XML,-JSON
 
 **Documentation**
 
-montrer une ville differente, celle à la laquelle on ne prend pas attention ; celle ou on peut s'arreter 5 min sur un banc pour regarder; les premiers éssais sont fait à partir des localisations des bancs dans la ville de Geneve
-References
+montrer une ville différente, celle à la laquelle on ne prend pas attention ; celle ou on peut s'arrêter 5 min sur un banc pour regarder; les premiers essais sont fait à partir des localisations des bancs dans la ville de Genève
 
-[Waend]
-[geographies ubjective] +
+**References**
+
+[Waend](http://waend.com)
+[geographies subjective](http://www.geographiesubjective.org/Geographie_subjective/Presentation.html) +
