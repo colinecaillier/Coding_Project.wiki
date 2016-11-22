@@ -1,6 +1,6 @@
 _Titre provisoire _ -
 
-_** ## Proxémie & quotidien **_
+_** Proxémie & quotidien **_
 
 Projet autour de la cartographie subjective
 
@@ -15,14 +15,14 @@ Librairie Particles for P5 + [overpass-turbo](http://overpass-turbo.eu) api. iss
 
 > cartophoto des bancs > recherche par (latitude ; longitude) pour affichage photo
 > Une sorte de Bench go !
-> flicker ( radial autour d'une geo )  [Api Flickr] https://www.flickr.com/services/api/explore/flickr.photos.search
+> flicker ( radial autour d'une géo )  [Api Flickr] https://www.flickr.com/services/api/explore/flickr.photos.search
    [docs supplémentaire]   https://github.com/processing/p5.js/wiki/Loading-external-files:-AJAX,-XML,-JSON
 
 **Documentation**
 
 montrer une ville différente, celle à la laquelle on ne prend pas attention ; celle ou on peut s'arrêter 5 min sur un banc pour regarder; les premiers essais sont fait à partir des localisations des bancs dans la ville de Genève
 
-**References**
+**Reférences**
 
 [Waend](http://waend.com)
 [geographies subjective](http://www.geographiesubjective.org/Geographie_subjective/Presentation.html) +
