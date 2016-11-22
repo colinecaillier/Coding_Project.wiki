@@ -16,7 +16,8 @@ Librairie Particles for P5 + [overpass-turbo](http://overpass-turbo.eu) api. iss
 > cartophoto des bancs > recherche par (latitude ; longitude) pour affichage photo
 > Une sorte de Bench go !
 > flicker ( radial autour d'une géo )  [Api Flickr](https://www.flickr.com/services/api/explore/flickr.photos.search)
-   [docs supplémentaire](https://github.com/processing/p5.js/wiki/Loading-external-files:-AJAX,-XML,-JSON)
+ 
+[docs supplémentaire](https://github.com/processing/p5.js/wiki/Loading-external-files:-AJAX,-XML,-JSON)
 
 **Documentation**
 
@@ -25,4 +26,5 @@ montrer une ville différente, celle à la laquelle on ne prend pas attention ; 
 **Reférences**
 
 [Waend](http://waend.com)
+
 [geographies subjective](http://www.geographiesubjective.org/Geographie_subjective/Presentation.html) +
