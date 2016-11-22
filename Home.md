@@ -1,6 +1,6 @@
-_Titre provisoire _ -
+_Titre provisoire _
 
-_** Proxémie & quotidien **_
+_Proxémie & quotidien_
 
 Projet autour de la cartographie subjective
 
