@@ -25,11 +25,4 @@ Librairie Particles for P5 + [overpass-turbo](http://overpass-turbo.eu) api. iss
 
 montrer une ville différente, celle à la laquelle on ne prend pas attention ; celle ou on peut s'arrêter 5 min sur un banc pour regarder; les premiers essais sont fait à partir des localisations des bancs dans la ville de Genève
 
-**Reférences**
-
-[Waend](http://waend.com)
-
-[geographies subjective](http://www.geographiesubjective.org/Geographie_subjective/Presentation.html) +
-
-[walking papers](http://walking-papers.org)
 
