@@ -1,7 +1,7 @@
 > notion de psychogéographie
 
 
-
+### Références / projets existants.
 
 [Waend](http://waend.com)
 
