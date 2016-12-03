@@ -24,4 +24,9 @@
 [leafletjs](http://leafletjs.com)
 > an open-source JavaScript library for mobile-friendly interactive maps
 
+[Polymap](http://polymaps.org)
+>
+
+[Protovis](http://mbostock.github.io/protovis/)
+
 
