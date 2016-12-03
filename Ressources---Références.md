@@ -10,3 +10,18 @@
 [walking papers](http://walking-papers.org)
 
 [AUTRES](http://planbperformance.net/works/)
+
+### Tools for map
+
+
+[Mapnik](http://mapnik.org/index.html) 
+>
+
+[Kartograph](http://kartograph.org)
+> for building interactive map applications without Google Maps or any other mapping service
+
+
+[leafletjs](http://leafletjs.com)
+> an open-source JavaScript library for mobile-friendly interactive maps
+
+
