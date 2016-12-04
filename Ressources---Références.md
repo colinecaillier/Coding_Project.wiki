@@ -11,6 +11,8 @@
 
 [AUTRES](http://planbperformance.net/works/)
 
+[Mapping the Soul of the City](http://thecreatorsproject.vice.com/fr/blog/nyc-creative-map-making-book)
+
 ### Tools for map
 
 
