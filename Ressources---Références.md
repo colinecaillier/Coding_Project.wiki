@@ -27,8 +27,16 @@
 > an open-source JavaScript library for mobile-friendly interactive maps
 
 [Polymap](http://polymaps.org)
->
+
 
 [Protovis](http://mbostock.github.io/protovis/)
 
 
+### Outils utilisés
+
+
+[mapbox](https://www.mapbox.com)
+> Styles des layers
+
+[leaflet](http://leafletjs.com)
+> carte et utilisation sur smartphone
